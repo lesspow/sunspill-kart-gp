@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SUNSPILL KART GP — drift, boost &amp; bubble-shield racing</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+
+  <section id="title" class="panel-screen">
+    <div class="title-card">
+      <div class="kicker">★ SEASIDE GRAND PRIX ★</div>
+      <h1>SUNSPILL<br><span>KART GP</span></h1>
+      <p class="tag">Eight karts. Three circuits. Drift the bends, grab the star boxes,
+      bubble-shield the slicks — and cross the line first.</p>
+      <div id="tracks"></div>
+      <div class="controls-line">
+        <b>↑/W</b> drive · <b>←→/AD</b> or mouse steer · <b>↓/S</b> brake ·
+        <b>Shift/Space</b> drift, release to boost · <b>E / click</b> item ·
+        <b>C</b> camera · <b>P</b> pause · <b>M</b> mute
+      </div>
+      <button id="startBtn" class="big-btn">🏁 &nbsp;START RACE</button>
+      <div id="bestLine" class="best-line"></div>
+    </div>
+  </section>
+
+  <section id="pause" class="panel-screen hidden">
+    <div class="small-card">
+      <h2>Paused</h2>
+      <p>↑/W drive · ←→/AD or mouse steer · ↓/S brake<br>
+      Shift/Space drift (release = boost) · E/click use item<br>
+      C camera · R reset to track · M mute</p>
+      <button id="resumeBtn" class="big-btn">RESUME</button>
+      <button id="quitBtn" class="ghost-btn">Quit to title</button>
+    </div>
+  </section>
+
+  <section id="results" class="panel-screen hidden">
+    <div class="results-card">
+      <div class="kicker">🏁 RACE COMPLETE</div>
+      <h2 id="resultHead">1st place!</h2>
+      <div id="resultSub" class="result-sub"></div>
+      <ol id="standings"></ol>
+      <div class="btn-row">
+        <button id="againBtn" class="big-btn">↻ &nbsp;RACE AGAIN</button>
+        <button id="changeBtn" class="ghost-btn">Change circuit</button>
+      </div>
+    </div>
+  </section>
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
